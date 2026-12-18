@@ -1,6 +1,6 @@
 # brittany-portfolio
 
-Pixel-perfect Next.js clone of [brittanychiang.com](https://brittanychiang.com/), including the `/archive` page and the Tardis "time travel" dialog.
+Pixel-perfect Next.js clone of [brittanychiang.com](https://abderrazzak-portfolio.vercel.app/), including the `/archive` page and the Tardis "time travel" dialog.
 
 Built with Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS (live compiled stylesheet), Framer Motion, and Radix Dialog.
 

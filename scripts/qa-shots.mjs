@@ -27,7 +27,7 @@ for (const target of targets) {
   page.on("pageerror", (err) => errors.push(`PAGEERROR: ${err.message}`));
 
   for (const [label, url] of [
-    ["live", "https://brittanychiang.com/"],
+    ["live", "https://abderrazzak-portfolio.vercel.app/"],
     ["clone", "http://localhost:3000/"],
   ]) {
     await page.goto(url, { waitUntil: "networkidle", timeout: 60000 });
@@ -80,7 +80,7 @@ for (const target of targets) {
 
     // archive
     await page.goto(
-      label === "live" ? "https://brittanychiang.com/archive" : "http://localhost:3000/archive",
+      label === "live" ? "https://abderrazzak-portfolio.vercel.app/archive" : "http://localhost:3000/archive",
       { waitUntil: "networkidle", timeout: 60000 },
     );
     await page.waitForTimeout(800);

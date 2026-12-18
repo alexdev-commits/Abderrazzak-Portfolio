@@ -5,7 +5,7 @@ const page = await context.newPage();
 const logs = [];
 page.on("console", (m) => logs.push(`${m.type()}: ${m.text()}`));
 page.on("pageerror", (e) => logs.push(`pageerror: ${e.message}`));
-await page.goto("https://brittanychiang.com/", { waitUntil: "networkidle", timeout: 60000 });
+await page.goto("https://abderrazzak-portfolio.vercel.app/", { waitUntil: "networkidle", timeout: 60000 });
 await page.waitForTimeout(1000);
 const info = await page.evaluate(() => {
   const nav = document.querySelector(".nav");

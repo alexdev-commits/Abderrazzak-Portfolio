@@ -13,7 +13,7 @@ async function run(viewport, reducedMotion) {
   page.on("pageerror", (err) => errors.push(`PAGEERROR: ${err.message}`));
 
   for (const [label, url] of [
-    ["live", "https://brittanychiang.com/"],
+    ["live", "https://abderrazzak-portfolio.vercel.app/"],
     ["clone", "http://localhost:3000/"],
   ]) {
     await page.goto(url, { waitUntil: "networkidle", timeout: 60000 });

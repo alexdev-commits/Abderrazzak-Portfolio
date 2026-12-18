@@ -5,7 +5,7 @@ const context = await browser.newContext({ viewport: { width: 1440, height: 900 
 const page = await context.newPage();
 
 for (const [label, url] of [
-  ["live", "https://brittanychiang.com/"],
+  ["live", "https://abderrazzak-portfolio.vercel.app/"],
   ["clone", "http://localhost:3000/"],
 ]) {
   await page.goto(url, { waitUntil: "networkidle", timeout: 60000 });

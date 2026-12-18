@@ -2,7 +2,7 @@
 
 Date: 2026-12-18
 Clone: production build (`npm run build` + `npm run start -- -p 3000`) at `http://localhost:3000`
-Live reference: `https://brittanychiang.com/` and `https://brittanychiang.com/archive`
+Live reference: `https://abderrazzak-portfolio.vercel.app/` and `https://abderrazzak-portfolio.vercel.app/archive`
 Tooling: Playwright 1.66.1 Chromium (headless), scripts in `scripts/`.
 
 ## Pixel comparison (full-page screenshots, reduced motion)
