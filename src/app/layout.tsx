@@ -1,9 +1,9 @@
 ﻿import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = "https://brittanychiang.com";
+const siteUrl = "https://abderrazzak-portfolio.vercel.app";
 const description =
-  "Abderrazzak Elkhatabi is a software engineer who builds accessible, inclusive products and digital experiences for the web.";
+  "Abderrazzak Elkhatabi is a software developer who builds modern, accessible, and responsive web applications and digital experiences.";
 
 const fontPreloads = [
   "730e8169368baf37-s.p.woff2",
@@ -36,8 +36,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    creator: "@bchiang7",
-    site: "@bchiang7",
     title: "Abderrazzak Elkhatabi",
     description,
     images: [`${siteUrl}/og.png`],
@@ -69,9 +67,7 @@ export const metadata: Metadata = {
   },
   manifest: "/favicon/site.webmanifest",
   other: {
-    image: `${siteUrl}/og.png`,
     "msapplication-TileColor": "#0f172a",
-    "google-site-verification": "DCl7VAf9tcz6eD9gb67NfkNnJ1PKRNcg8qQiwpbx9Lk",
   },
 };
 
