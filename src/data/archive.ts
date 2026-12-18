@@ -250,7 +250,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/time-to-have-more-fun"
+        "url": "https://github.com/alexdev-commits/time-to-have-more-fun"
       },
       {
         "title": "time-to-have-more-fun.now.sh",
@@ -318,7 +318,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/octoprofile"
+        "url": "https://github.com/alexdev-commits/octoprofile"
       },
       {
         "title": "octoprofile.now.sh",
@@ -336,7 +336,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/google-keep-vue-firebase"
+        "url": "https://github.com/alexdev-commits/google-keep-vue-firebase"
       }
     ]
   },
@@ -351,7 +351,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/spotify-profile"
+        "url": "https://github.com/alexdev-commits/spotify-profile"
       },
       {
         "title": "spotify-profile.herokuapp.com",
@@ -440,7 +440,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/spotify-top-tracks-2017"
+        "url": "https://github.com/alexdev-commits/spotify-top-tracks-2017"
       }
     ]
   },
@@ -457,7 +457,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/halcyon-site"
+        "url": "https://github.com/alexdev-commits/halcyon-site"
       },
       {
         "title": "halcyon-theme.netlify.com",
@@ -522,7 +522,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/bchiang7.github.io"
+        "url": "https://github.com/alexdev-commits/bchiang7.github.io"
       },
       {
         "title": "v3.brittanychiang.com",
@@ -559,7 +559,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/CS3200-Project"
+        "url": "https://github.com/alexdev-commits/CS3200-Project"
       }
     ]
   },
@@ -575,7 +575,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/Redesign-myNEU"
+        "url": "https://github.com/alexdev-commits/Redesign-myNEU"
       },
       {
         "title": "bchiang7.github.io/Redesign-myNEU",
@@ -610,7 +610,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/v2"
+        "url": "https://github.com/alexdev-commits/v2"
       },
       {
         "title": "v2.brittanychiang.com",
@@ -629,7 +629,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/DemoWebApp"
+        "url": "https://github.com/alexdev-commits/DemoWebApp"
       }
     ]
   },
@@ -659,7 +659,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/react-profile"
+        "url": "https://github.com/alexdev-commits/react-profile"
       },
       {
         "title": "bchiang7.github.io/react-profile",
@@ -680,7 +680,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/WebDevSpring2016/tree/master/public/project"
+        "url": "https://github.com/alexdev-commits/WebDevSpring2016/tree/master/public/project"
       }
     ]
   },
@@ -696,7 +696,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/v1"
+        "url": "https://github.com/alexdev-commits/v1"
       },
       {
         "title": "v1.brittanychiang.com",
@@ -714,7 +714,7 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/bchiang7/fontipsums/"
+        "url": "https://github.com/alexdev-commits/fontipsums/"
       },
       {
         "title": "bchiang7.github.io/fontipsums",

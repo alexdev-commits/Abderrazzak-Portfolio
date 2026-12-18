@@ -7,12 +7,12 @@ export const profile = {
 export const socials = [
   {
     title: "GitHub",
-    url: "https://github.com/bchiang7",
+    url: "https://github.com/alexdev-commits",
     icon: "github",
   },
   {
     title: "LinkedIn",
-    url: "https://www.linkedin.com/in/bchiang7/",
+    url: "https://www.linkedin.com/in/developerstack/",
     icon: "linkedin",
   },
   {
@@ -22,7 +22,7 @@ export const socials = [
   },
   {
     title: "Instagram",
-    url: "https://instagram.com/bchiang7",
+    url: "https://www.instagram.com/adev.end",
     icon: "instagram",
   },
   {
@@ -180,7 +180,7 @@ export const projects: Project[] = [
     alt: "Spotify Profile app homepage",
     desc: "Web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more.",
     tech: ["React", "Express", "Spotify API", "Heroku"],
-    github: "https://github.com/bchiang7/spotify-profile",
+    github: "https://github.com/alexdev-commits/spotify-profile",
   },
   {
     title: "Halcyon Theme",
@@ -198,7 +198,7 @@ export const projects: Project[] = [
     alt: "brittanychiang.com version 4 hero section",
     desc: "An old portfolio site built with Gatsby with 6k+ stars and 3k+ forks",
     tech: ["Gatsby", "Styled Components", "Netlify"],
-    github: "https://github.com/bchiang7/v4",
+    github: "https://github.com/alexdev-commits/v4",
   },
 ];
 

@@ -19,7 +19,7 @@
 - `p.mt-4.max-w-xs.leading-normal` → "I build accessible, pixel-perfect experiences for the web."
 - `nav.nav.hidden.lg:block[aria-label="In-page jump links"]` → `ul.mt-16.w-max`; each link `group flex items-center py-3 ` (+ `active` on first); indicator `nav-indicator mr-4 h-px w-8 bg-slate-600 transition-all group-hover:w-16 group-hover:bg-slate-200 group-focus-visible:w-16 group-focus-visible:bg-slate-200 motion-reduce:transition-none`; text `nav-text text-xs font-bold uppercase tracking-widest text-slate-500 group-hover:text-slate-200 group-focus-visible:text-slate-200`.
 - Socials: `ul.ml-1.mt-8.flex.items-center[aria-label="Social media"]`, each `li.mr-5.shrink-0.text-xs`; anchor `block` + sr-only name + icon `h-6 w-6` (`h-5 w-5` for twitter-x, unused).
-- Social URLs: GitHub `https://github.com/bchiang7`, LinkedIn `https://www.linkedin.com/in/bchiang7/`, CodePen `https://codepen.io/bchiang7`, Instagram `https://instagram.com/bchiang7`, Goodreads profile.
+- Social URLs: GitHub `https://github.com/alexdev-commits`, LinkedIn `https://www.linkedin.com/in/developerstack/`, CodePen `https://codepen.io/bchiang7`, Instagram `https://www.instagram.com/adev.end`, Goodreads profile.
 
 ## `About` (`src/components/About.tsx`)
 
