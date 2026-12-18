@@ -1,0 +1,549 @@
+{
+  "1440-no-preference-live": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "blur(0px)",
+      "rootStyle": null,
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "scrollSpy": {
+      "experience": "#about",
+      "projects": "#about",
+      "writing": "#about",
+      "about": "#about"
+    },
+    "spotlight": "background: radial-gradient(600px at 700px 807px, rgba(29, 78, 216, 0.15), transparent 80%);",
+    "hover": {
+      "opacities": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "overlayBg": "rgba(30, 41, 59, 0.5)",
+      "overlayShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(148, 163, 184, 0.1) 0px 1px 0px 0px inset",
+      "navIndicatorWidth": "64px"
+    },
+    "navHover": {
+      "indicatorWidth": "64px",
+      "indicatorBg": "rgb(226, 232, 240)",
+      "textColor": "rgb(226, 232, 240)"
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\" clip-rule=\"evenodd\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 3860
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "1440-no-preference-clone": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "none",
+      "rootStyle": "background:radial-gradient(\n              600px circle at 0px 0px,\n              rgba(29, 78, 216, 0.15),\n              transparent 80%\n            )",
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "scrollSpy": {
+      "experience": "#experience",
+      "projects": "#projects",
+      "writing": null,
+      "about": "#about"
+    },
+    "spotlight": "background: radial-gradient(600px at 700px 781px, rgba(29, 78, 216, 0.15), transparent 80%);",
+    "hover": {
+      "opacities": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "overlayBg": "rgba(30, 41, 59, 0.5)",
+      "overlayShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(148, 163, 184, 0.1) 0px 1px 0px 0px inset",
+      "navIndicatorWidth": "64px"
+    },
+    "navHover": {
+      "indicatorWidth": "64px",
+      "indicatorBg": "rgb(226, 232, 240)",
+      "textColor": "rgb(226, 232, 240)"
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 3860
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "1440-no-preference-errors": [],
+  "1440-reduce-live": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "none",
+      "rootStyle": null,
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "scrollSpy": {
+      "experience": "#about",
+      "projects": "#about",
+      "writing": "#about",
+      "about": "#about"
+    },
+    "spotlight": "background: radial-gradient(600px at 700px 781px, rgba(29, 78, 216, 0.15), transparent 80%);",
+    "hover": {
+      "opacities": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "overlayBg": "rgba(30, 41, 59, 0.5)",
+      "overlayShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(148, 163, 184, 0.1) 0px 1px 0px 0px inset",
+      "navIndicatorWidth": "64px"
+    },
+    "navHover": {
+      "indicatorWidth": "64px",
+      "indicatorBg": "rgb(226, 232, 240)",
+      "textColor": "rgb(226, 232, 240)"
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\" clip-rule=\"evenodd\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 3860
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "1440-reduce-clone": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "none",
+      "rootStyle": "background:radial-gradient(\n              600px circle at 0px 0px,\n              rgba(29, 78, 216, 0.15),\n              transparent 80%\n            )",
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "scrollSpy": {
+      "experience": "#experience",
+      "projects": "#projects",
+      "writing": null,
+      "about": "#about"
+    },
+    "spotlight": "background: radial-gradient(600px at 700px 807px, rgba(29, 78, 216, 0.15), transparent 80%);",
+    "hover": {
+      "opacities": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "overlayBg": "rgba(30, 41, 59, 0.5)",
+      "overlayShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(148, 163, 184, 0.1) 0px 1px 0px 0px inset",
+      "navIndicatorWidth": "64px"
+    },
+    "navHover": {
+      "indicatorWidth": "64px",
+      "indicatorBg": "rgb(226, 232, 240)",
+      "textColor": "rgb(226, 232, 240)"
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 3860
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "1440-reduce-errors": [],
+  "390-no-preference-live": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "blur(0px)",
+      "rootStyle": null,
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\" clip-rule=\"evenodd\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 5262
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "390-no-preference-clone": {
+    "afterLoad": {
+      "wrapperFont": "__inter_20b187, __inter_Fallback_20b187, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "headerOpacity": "1",
+      "mainOpacity": "1",
+      "firstPOpacity": "1",
+      "firstPTransform": "none",
+      "firstPFilter": "none",
+      "rootStyle": "background:radial-gradient(\n              600px circle at 0px 0px,\n              rgba(29, 78, 216, 0.15),\n              transparent 80%\n            )",
+      "activeNav": "#about",
+      "navLinks": [
+        {
+          "href": "#about",
+          "cls": "group flex items-center py-3 active"
+        },
+        {
+          "href": "#experience",
+          "cls": "group flex items-center py-3 "
+        },
+        {
+          "href": "#projects",
+          "cls": "group flex items-center py-3 "
+        }
+      ]
+    },
+    "modal": {
+      "present": true,
+      "overlayClass": "DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+      "overlayParentClass": "absolute bottom-0 right-0",
+      "contentClass": "DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center",
+      "title": "Looking for a different site? Go back in time...",
+      "titleClass": "mx-auto mb-12 max-w-xs text-center text-2xl font-semibold leading-tight tracking-tight text-slate-700 sm:text-3xl lg:max-w-md lg:text-4xl",
+      "role": "dialog",
+      "links": [
+        {
+          "href": "https://v1.brittanychiang.com",
+          "label": "brittanychiang.com version 1",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v2.brittanychiang.com",
+          "label": "brittanychiang.com version 2",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v3.brittanychiang.com",
+          "label": "brittanychiang.com version 3",
+          "cls": "group relative block transition-all"
+        },
+        {
+          "href": "https://v4.brittanychiang.com",
+          "label": "brittanychiang.com version 4",
+          "cls": "group relative block transition-all"
+        }
+      ],
+      "credit": "<a class=\"group relative block transition-all\" href=\"https://v1.brittanychiang.com\" aria-label=\"brittanychiang.com version 1\"><img alt=\"Screenshot of brittanychiang.com version 1\" loading=\"lazy\" width=\"180\" height=\"48\" decoding=\"async\" data-nimg=\"1\" class=\"mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl\" srcset=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=256&amp;q=75 1x, /_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75 2x\" src=\"/_next/image?url=%2Fimages%2Fold%2Fv1.png&amp;w=384&amp;q=75\" style=\"color: transparent;\"><div class=\"absolute left-0 top-0 hidden h-full w-full items-center justify-center rounded border-4 border-teal-400/0 bg-zinc-900/30 align-middle opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 lg:flex\"><h3 class=\"not-sr-only text-xl font-semibold text-white\">v1</h3></div></a>",
+      "closeBtn": "<button class=\"absolute right-0 top-0 p-4 hover:text-slate-200 focus-visible:text-slate-200\" aria-label=\"Close\" type=\"button\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\" class=\"h-7 w-7\" aria-hidden=\"true\"><path d=\"M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z\"></path></svg></button>",
+      "portalChildren": [
+        "BUTTON.hover:-text-teal-300 inline-flex items-center px-2 py-4 font-medium text-slate-400 hover:-translate-y-2",
+        "DIV.DialogOverlay portal fixed left-0 top-0 z-40 h-screen w-screen bg-slate-900/10 backdrop-blur transition",
+        "DIV.DialogContent fixed left-1/2 top-1/2 z-40 flex h-full w-full -translate-x-1/2 -translate-y-1/2 justify-center rounded sm:items-center"
+      ]
+    },
+    "afterModalOpen": {
+      "bodyOverflow": "hidden",
+      "scrollHeight": 5262
+    },
+    "modalClosed": true,
+    "modalClosedByButton": true,
+    "focusAfterClose": "Click to time travel",
+    "afterClose": {
+      "bodyOverflow": "visible"
+    }
+  },
+  "390-no-preference-errors": []
+}

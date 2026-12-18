@@ -1,0 +1,14 @@
+
+> brittany-portfolio@1.0.0 dev
+> next dev --port 3000
+
+   ▲ Next.js 15.5.31
+   - Local:        http://localhost:3000
+   - Network:      http://169.254.241.221:3000
+
+ ✓ Starting...
+ ✓ Ready in 6.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 18.2s (1687 modules)
+ ✓ Compiled in 826ms (760 modules)
+[?25h

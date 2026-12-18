@@ -1,0 +1,3365 @@
+{
+  "desktop-live": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 3860,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          128,
+          96,
+          561,
+          48
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          128,
+          156,
+          561,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          704,
+          94,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          704,
+          607,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          704,
+          2194,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          704,
+          3100,
+          1,
+          1
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          860,
+          608,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          860,
+          839,
+          452,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          860,
+          1192,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          860,
+          1441,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          860,
+          1630,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          860,
+          1837,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          860,
+          2195,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          860,
+          2344,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          860,
+          2589,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          860,
+          2750,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          860,
+          3135,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          860,
+          3262,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          860,
+          3389,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          860,
+          3515,
+          452,
+          26
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2199,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2348,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2593,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2754,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3101,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3228,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3354,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3481,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": true,
+        "nw": 678,
+        "rect": [
+          1332,
+          3757,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "desktop-live-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 3763,
+    "scrollWidth": 1440,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective\n\t\nUpstatement\n\t\nNext.js\nTypeScript\nSCSS\nContentful\n\t\nemersoncollective.com",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda\n\t\nMullenLowe\n\t\nTumblr\nHTML\nCSS\nJavaScript\n\t",
+    "h1": "All Projects",
+    "header": "Year\tProject\tMade at\tBuilt with\tLink\n"
+  },
+  "desktop-clone": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 3860,
+    "scrollWidth": 1440,
+    "innerWidth": 1440,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          128,
+          96,
+          561,
+          48
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          128,
+          156,
+          561,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          704,
+          94,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          704,
+          607,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          704,
+          2194,
+          1,
+          1
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          704,
+          3100,
+          1,
+          1
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          860,
+          608,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          860,
+          839,
+          452,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          860,
+          1192,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          860,
+          1441,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          860,
+          1630,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          860,
+          1837,
+          452,
+          22
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          860,
+          2195,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          860,
+          2344,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          860,
+          2589,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          860,
+          2750,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          860,
+          3135,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          860,
+          3262,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          860,
+          3389,
+          452,
+          26
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          860,
+          3515,
+          452,
+          26
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2199,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2348,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2593,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          2754,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3101,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3228,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3354,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          705,
+          3481,
+          140,
+          79
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": true,
+        "nw": 678,
+        "rect": [
+          1332,
+          3757,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "desktop-clone-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 3763,
+    "scrollWidth": 1440,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective\n\t\nUpstatement\n\t\nNext.js\nTypeScript\nSCSS\nContentful\n\t\nemersoncollective.com",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda\n\t\nMullenLowe\n\t\nTumblr\nHTML\nCSS\nJavaScript\n\t",
+    "h1": "All Projects",
+    "header": "Year\tProject\tMade at\tBuilt with\tLink\n"
+  },
+  "desktop-errors": [],
+  "tablet-live": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 4137,
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          48,
+          64,
+          672,
+          48
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          48,
+          124,
+          672,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          48,
+          388,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          48,
+          878,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          48,
+          2431,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          48,
+          3366,
+          672,
+          20
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          220,
+          934,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          220,
+          1144,
+          500,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          220,
+          1476,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          220,
+          1704,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          220,
+          1893,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          220,
+          2100,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          220,
+          2487,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          220,
+          2636,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          220,
+          2881,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          220,
+          3042,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          220,
+          3461,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          220,
+          3597,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          220,
+          3732,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          220,
+          3868,
+          500,
+          26
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2491,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2640,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2885,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3046,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3422,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3558,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3694,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3829,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": true,
+        "nw": 678,
+        "rect": [
+          660,
+          4035,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "tablet-live-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 2958,
+    "scrollWidth": 768,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective\n\t\nemersoncollective.com",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda\n\t",
+    "h1": "All Projects",
+    "header": "Year\tProject\tLink\n"
+  },
+  "tablet-clone": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 4137,
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          48,
+          64,
+          672,
+          48
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          48,
+          124,
+          672,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          48,
+          388,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          48,
+          878,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          48,
+          2431,
+          672,
+          20
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          48,
+          3366,
+          672,
+          20
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          220,
+          934,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          220,
+          1144,
+          500,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          220,
+          1476,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          220,
+          1704,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          220,
+          1893,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          220,
+          2100,
+          500,
+          22
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          220,
+          2487,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          220,
+          2636,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          220,
+          2881,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          220,
+          3042,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          220,
+          3461,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          220,
+          3597,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          220,
+          3732,
+          500,
+          26
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          220,
+          3868,
+          500,
+          26
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2491,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2640,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          2885,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3046,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3422,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3558,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3694,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          48,
+          3829,
+          156,
+          88
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": true,
+        "nw": 678,
+        "rect": [
+          660,
+          4035,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "tablet-clone-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 2958,
+    "scrollWidth": 768,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective\n\t\nemersoncollective.com",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda\n\t",
+    "h1": "All Projects",
+    "header": "Year\tProject\tLink\n"
+  },
+  "tablet-errors": [],
+  "mobile-live": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 5262,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          24,
+          48,
+          342,
+          40
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          24,
+          100,
+          342,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          24,
+          364,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          24,
+          1134,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          24,
+          3086,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          24,
+          4587,
+          342,
+          20
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          24,
+          1218,
+          342,
+          41
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          24,
+          1517,
+          342,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          24,
+          1976,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          24,
+          2253,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          24,
+          2491,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          24,
+          2747,
+          342,
+          41
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          24,
+          3142,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          24,
+          3441,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          24,
+          3856,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          24,
+          4146,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          114,
+          4659,
+          253,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          114,
+          4749,
+          253,
+          43
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          114,
+          4856,
+          253,
+          43
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          114,
+          4963,
+          253,
+          43
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          24,
+          3276,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          24,
+          3692,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          3981,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4313,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4643,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4733,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4840,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4947,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          282,
+          5160,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "mobile-live-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 2991,
+    "scrollWidth": 390,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda",
+    "h1": "All Projects",
+    "header": "Year\tProject\n"
+  },
+  "mobile-clone": {
+    "title": "Brittany Chiang",
+    "scrollHeight": 5262,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "h1": [
+      {
+        "text": "Brittany Chiang",
+        "rect": [
+          24,
+          48,
+          342,
+          40
+        ]
+      }
+    ],
+    "h2": [
+      {
+        "text": "Frontend Engineer",
+        "rect": [
+          24,
+          100,
+          342,
+          28
+        ]
+      },
+      {
+        "text": "About",
+        "rect": [
+          24,
+          364,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Experience",
+        "rect": [
+          24,
+          1134,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Projects",
+        "rect": [
+          24,
+          3086,
+          342,
+          20
+        ]
+      },
+      {
+        "text": "Writing",
+        "rect": [
+          24,
+          4587,
+          342,
+          20
+        ]
+      }
+    ],
+    "h3": [
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "rect": [
+          24,
+          1218,
+          342,
+          41
+        ]
+      },
+      {
+        "text": "Lead Engineer · UpstatementSenior EngineerEngineer",
+        "rect": [
+          24,
+          1517,
+          342,
+          66
+        ]
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "rect": [
+          24,
+          1976,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "rect": [
+          24,
+          2253,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "rect": [
+          24,
+          2491,
+          342,
+          22
+        ]
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "rect": [
+          24,
+          2747,
+          342,
+          41
+        ]
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "rect": [
+          24,
+          3142,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Spotify Profile",
+        "rect": [
+          24,
+          3441,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Halcyon Theme",
+        "rect": [
+          24,
+          3856,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "rect": [
+          24,
+          4146,
+          342,
+          26
+        ]
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "rect": [
+          114,
+          4659,
+          253,
+          26
+        ]
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "rect": [
+          114,
+          4749,
+          253,
+          43
+        ]
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "rect": [
+          114,
+          4856,
+          253,
+          43
+        ]
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "rect": [
+          114,
+          4963,
+          253,
+          43
+        ]
+      }
+    ],
+    "imgs": [
+      {
+        "alt": "Build a Spotify Connected App Newline course marketing card",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          24,
+          3276,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Spotify Profile app homepage",
+        "loaded": true,
+        "nw": 256,
+        "rect": [
+          24,
+          3692,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Halcyon Theme homepage hero with screenshot of VS Code editor",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          3981,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "brittanychiang.com version 4 hero section",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4313,
+          200,
+          113
+        ]
+      },
+      {
+        "alt": "Welcome to Black Parade by My Chemical Romance text with \"Black\" changed to \"AI\"",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4643,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Accessibility icon",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4733,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Telescope",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4840,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Headless horseman",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          24,
+          4947,
+          74,
+          41
+        ]
+      },
+      {
+        "alt": "Spinning Tardis from Doctor Who",
+        "loaded": false,
+        "nw": 0,
+        "rect": [
+          282,
+          5160,
+          100,
+          86
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "Skip to Content",
+        "href": "#content",
+        "cls": "absolute left-0 top-0 block -translate-x-full rounded bg-yellow-500 px-4 py-3 text-sm font-bold uppercase tracking-widest text-slate-900 focus-visible:translate-x-0 focus-visible:text-slate-900",
+        "aria": null
+      },
+      {
+        "text": "Brittany Chiang",
+        "href": "/",
+        "cls": "",
+        "aria": null
+      },
+      {
+        "text": "About",
+        "href": "#about",
+        "cls": "group flex items-center py-3 active",
+        "aria": null
+      },
+      {
+        "text": "Experience",
+        "href": "#experience",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "Projects",
+        "href": "#projects",
+        "cls": "group flex items-center py-3 ",
+        "aria": null
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/bchiang7",
+        "cls": "block",
+        "aria": "GitHub (opens in a new tab)"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/bchiang7/",
+        "cls": "block",
+        "aria": "LinkedIn (opens in a new tab)"
+      },
+      {
+        "text": "CodePen",
+        "href": "https://codepen.io/bchiang7",
+        "cls": "block",
+        "aria": "CodePen (opens in a new tab)"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://instagram.com/bchiang7",
+        "cls": "block",
+        "aria": "Instagram (opens in a new tab)"
+      },
+      {
+        "text": "Goodreads",
+        "href": "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+        "cls": "block",
+        "aria": "Goodreads (opens in a new tab)"
+      },
+      {
+        "text": "Klaviyo",
+        "href": "https://www.klaviyo.com/",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Composer",
+        "href": "https://www.klaviyo.com/composer",
+        "cls": "font-medium text-slate-200",
+        "aria": "Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Senior Frontend Engineer, Accessibility · Klaviyo",
+        "href": "https://www.klaviyo.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Senior Frontend Engineer, Accessibility at Klaviyo (opens in a new tab)"
+      },
+      {
+        "text": "Lead Engineer · Upstatement",
+        "href": "https://upstatement.com",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Lead Engineer at Upstatement (opens in a new tab)"
+      },
+      {
+        "text": "UI Engineer Co-op · Apple",
+        "href": "https://www.apple.com/apple-music/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "UI Engineer Co-op at Apple (opens in a new tab)"
+      },
+      {
+        "text": "MusicKit.js",
+        "href": "https://developer.apple.com/documentation/musickitjs",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "MusicKit.js (opens in a new tab)"
+      },
+      {
+        "text": "9to5Mac",
+        "href": "https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "9to5Mac (opens in a new tab)"
+      },
+      {
+        "text": "The Verge",
+        "href": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "The Verge (opens in a new tab)"
+      },
+      {
+        "text": "Developer · Scout Studio",
+        "href": "https://scout.camd.northeastern.edu/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Developer at Scout Studio (opens in a new tab)"
+      },
+      {
+        "text": "Software Engineer Co-op · Starry",
+        "href": "https://starry.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Software Engineer Co-op at Starry (opens in a new tab)"
+      },
+      {
+        "text": "Android App",
+        "href": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US&gl=US",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Android App (opens in a new tab)"
+      },
+      {
+        "text": "ScreenTime 2.0",
+        "href": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "ScreenTime 2.0 (opens in a new tab)"
+      },
+      {
+        "text": "Creative Technologist Co-op · MullenLowe U.S.",
+        "href": "https://us.mullenlowe.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Creative Technologist Co-op at MullenLowe U.S. (opens in a new tab)"
+      },
+      {
+        "text": "View Full Résumé",
+        "href": "/resume.pdf",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200 font-semibold text-slate-200 group/link text-base",
+        "aria": "View Full Résumé (opens in a new tab)"
+      },
+      {
+        "text": "Build a Spotify Connected App",
+        "href": "https://www.newline.co/courses/build-a-spotify-connected-app",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Build a Spotify Connected App (opens in a new tab)"
+      },
+      {
+        "text": "Spotify Profile",
+        "href": "https://spotify-profile.herokuapp.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Spotify Profile (opens in a new tab)"
+      },
+      {
+        "text": "719",
+        "href": "https://github.com/bchiang7/spotify-profile",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "719 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "Halcyon Theme",
+        "href": "https://halcyon-theme.netlify.app/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Halcyon Theme (opens in a new tab)"
+      },
+      {
+        "text": "100k+ Installs",
+        "href": "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "Over 100,000 installs on Visual Studio Code Marketplace (opens in a new tab)"
+      },
+      {
+        "text": "brittanychiang.com (v4)",
+        "href": "https://v4.brittanychiang.com/",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "brittanychiang.com (v4) (opens in a new tab)"
+      },
+      {
+        "text": "8,301",
+        "href": "https://github.com/bchiang7/v4",
+        "cls": "relative mt-2 inline-flex items-center text-sm font-medium text-slate-300",
+        "aria": "8301 stars on GitHub (opens in a new tab)"
+      },
+      {
+        "text": "View Full Project Archive",
+        "href": "/archive",
+        "cls": "inline-flex items-center font-medium leading-tight text-slate-200 font-semibold text-slate-200 group",
+        "aria": "View Full Project Archive"
+      },
+      {
+        "text": "Welcome to the AI Parade",
+        "href": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Welcome to the AI Parade (opens in a new tab)"
+      },
+      {
+        "text": "5 Common Accessibility Pitfalls and How to Avoid Them",
+        "href": "https://klaviyo.tech/5-common-accessibility-pitfalls-and-how-to-avoid-them-e316dfc55ff0",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "5 Common Accessibility Pitfalls and How to Avoid Them (opens in a new tab)"
+      },
+      {
+        "text": "Integrating Algolia Search with WordPress Multisite",
+        "href": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Integrating Algolia Search with WordPress Multisite (opens in a new tab)"
+      },
+      {
+        "text": "Building a Headless Mobile App CMS From Scratch",
+        "href": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+        "cls": "inline-flex items-baseline font-medium leading-tight text-slate-200  group/link text-base",
+        "aria": "Building a Headless Mobile App CMS From Scratch (opens in a new tab)"
+      },
+      {
+        "text": "Figma",
+        "href": "https://www.figma.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Figma (opens in a new tab)"
+      },
+      {
+        "text": "Visual Studio Code",
+        "href": "https://code.visualstudio.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Visual Studio Code (opens in a new tab)"
+      },
+      {
+        "text": "Next.js",
+        "href": "https://nextjs.org/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Next.js (opens in a new tab)"
+      },
+      {
+        "text": "Tailwind CSS",
+        "href": "https://tailwindcss.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Tailwind CSS (opens in a new tab)"
+      },
+      {
+        "text": "Vercel",
+        "href": "https://vercel.com/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Vercel (opens in a new tab)"
+      },
+      {
+        "text": "Inter",
+        "href": "https://rsms.me/inter/",
+        "cls": "font-medium text-slate-400",
+        "aria": "Inter (opens in a new tab)"
+      }
+    ],
+    "font": "\"Times New Roman\"",
+    "bodyBg": "rgb(15, 23, 42)",
+    "bodyColor": "rgb(148, 163, 184)"
+  },
+  "mobile-clone-archive": {
+    "title": "Archive | Brittany Chiang",
+    "scrollHeight": 2991,
+    "scrollWidth": 390,
+    "rows": 46,
+    "firstRow": "2023\n\t\nEmerson Collective",
+    "lastRow": "2015\n\t\nJetBlue HumanKinda",
+    "h1": "All Projects",
+    "header": "Year\tProject\n"
+  },
+  "mobile-errors": []
+}
