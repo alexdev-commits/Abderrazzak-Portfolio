@@ -14,7 +14,7 @@ Source of truth: saved SSR HTML, compiled CSS, and JS chunks under `docs/researc
 
 - `<html lang="en" class="scroll-smooth">`
 - `<body class="bg-slate-900 leading-relaxed text-slate-400 antialiased selection:bg-teal-300 selection:text-teal-900">`
-- Metadata: title template `%s | Brittany Chiang`, default `Brittany Chiang`, description, Open Graph, Twitter card, favicons, webmanifest, theme color `#0f172a`, `msapplication-TileColor`, Google site verification.
+- Metadata: title template `%s | Abderrazzak Elkhatabi`, default `Abderrazzak Elkhatabi`, description, Open Graph, Twitter card, favicons, webmanifest, theme color `#0f172a`, `msapplication-TileColor`, Google site verification.
 - Font preloads for the nine Inter `woff2` files stored in `public/fonts/` (paths rewritten from `/_next/static/media/` because Next.js rejects a `public/_next` folder).
 - `globals.css` is the live compiled Tailwind/custom stylesheet copied from `docs/research/live.css`.
 
@@ -38,7 +38,7 @@ Spotlight
 └─ HomePage (client)
    └─ div.lg:flex.lg:justify-between.lg:gap-4            (fades in after mount/device detection)
       ├─ Sidebar (header.lg:sticky.lg:top-0.lg:max-h-screen.lg:w-[48%]...)
-      │  ├─ h1 "Brittany Chiang" (Link → /)
+      │  ├─ h1 "Abderrazzak Elkhatabi" (Link → /)
       │  ├─ h2 "Frontend Engineer"
       │  ├─ p tagline
       │  ├─ nav.nav (hidden below lg)
@@ -68,7 +68,7 @@ Every section starts with a sticky mobile header (`sticky top-0 z-20 -mx-6 mb-4 
 ```
 Spotlight
 └─ div.lg:py-24
-   ├─ Link "/" (teal, left arrow) "Brittany Chiang"
+   ├─ Link "/" (teal, left arrow) "Abderrazzak Elkhatabi"
    ├─ h1 "All Projects"
    └─ table#content.mt-12.w-full.border-collapse.text-left
       ├─ thead.sticky.top-0.z-10... (Year, Project, Made at, Built with, Link)

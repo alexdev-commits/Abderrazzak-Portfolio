@@ -30,7 +30,7 @@ export function Sidebar({ sections, orchestrate = true }: SidebarProps) {
           className="text-4xl font-bold tracking-tight text-slate-200 sm:text-5xl"
           variants={itemVariants}
         >
-          <NextLink href="/">Brittany Chiang</NextLink>
+          <NextLink href="/">Abderrazzak Elkhatabi</NextLink>
         </motion.h1>
         <motion.h2
           className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl"

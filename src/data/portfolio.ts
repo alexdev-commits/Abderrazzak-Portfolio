@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Brittany Chiang",
+  name: "Abderrazzak Elkhatabi",
   title: "Frontend Engineer",
   tagline: "I build accessible, pixel-perfect experiences for the web.",
 };

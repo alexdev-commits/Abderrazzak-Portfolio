@@ -22,7 +22,7 @@ export default function ArchivePage() {
             use="arrow-internal"
             className="mr-1 h-4 w-4 rotate-180 transition-transform group-hover:-translate-x-2"
           />
-          Brittany Chiang
+          Abderrazzak Elkhatabi
         </NextLink>
         <h1 className="text-4xl font-bold tracking-tight text-slate-200 sm:text-5xl">
           All Projects

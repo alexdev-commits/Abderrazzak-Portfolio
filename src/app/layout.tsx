@@ -3,7 +3,7 @@ import "./globals.css";
 
 const siteUrl = "https://brittanychiang.com";
 const description =
-  "Brittany Chiang is a software engineer who builds accessible, inclusive products and digital experiences for the web.";
+  "Abderrazzak Elkhatabi is a software engineer who builds accessible, inclusive products and digital experiences for the web.";
 
 const fontPreloads = [
   "730e8169368baf37-s.p.woff2",
@@ -20,16 +20,16 @@ const fontPreloads = [
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Brittany Chiang",
-    template: "%s | Brittany Chiang",
+    default: "Abderrazzak Elkhatabi",
+    template: "%s | Abderrazzak Elkhatabi",
   },
   description,
-  applicationName: "Brittany Chiang",
+  applicationName: "Abderrazzak Elkhatabi",
   openGraph: {
     locale: "en_US",
-    siteName: "Brittany Chiang",
+    siteName: "Abderrazzak Elkhatabi",
     type: "website",
-    title: "Brittany Chiang",
+    title: "Abderrazzak Elkhatabi",
     description,
     url: `${siteUrl}/`,
     images: [{ url: `${siteUrl}/og.png` }],
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     creator: "@bchiang7",
     site: "@bchiang7",
-    title: "Brittany Chiang",
+    title: "Abderrazzak Elkhatabi",
     description,
     images: [`${siteUrl}/og.png`],
   },

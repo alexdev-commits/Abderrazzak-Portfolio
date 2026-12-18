@@ -19,7 +19,7 @@ Tooling: Playwright 1.66.1 Chromium (headless), scripts in `scripts/`.
 - No horizontal overflow at any tested width (`scrollWidth` equals viewport width for both).
 - All 9 main-page images loaded on desktop/tablet; 7 deferred images on mobile matched the live lazy-loading state.
 - Font families, body background `rgb(15, 23, 42)`, and body text color `rgb(148, 163, 184)` match.
-- Page titles: `Brittany Chiang` (home), `Archive | Brittany Chiang` (archive).
+- Page titles: `Abderrazzak Elkhatabi` (home), `Archive | Abderrazzak Elkhatabi` (archive).
 - Archive rows: 46 in both; first row 2023 Emerson Collective, last row 2015 JetBlue HumanKinda; headers and responsive columns match.
 
 Screenshots: `docs/design-references/live-*.png`, `clone-*.png`, diff masks `diff-*.png`.

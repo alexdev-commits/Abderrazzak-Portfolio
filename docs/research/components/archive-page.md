@@ -2,9 +2,9 @@
 
 `src/app/archive/page.tsx` (server component, static prerender)
 
-- Metadata: `title: "Archive"` → rendered title `Archive | Brittany Chiang`.
+- Metadata: `title: "Archive"` → rendered title `Archive | Abderrazzak Elkhatabi`.
 - Wrapped in `Spotlight`, then `div.lg:py-24` (no extra `.font-sans` needed because Spotlight's inner shell already carries it).
-- Back link: Next `Link href="/"` classes `group mb-2 inline-flex items-center font-semibold leading-tight text-teal-300`; icon `arrow-internal` classes `mr-1 h-4 w-4 rotate-180 transition-transform group-hover:-translate-x-2`; text "Brittany Chiang".
+- Back link: Next `Link href="/"` classes `group mb-2 inline-flex items-center font-semibold leading-tight text-teal-300`; icon `arrow-internal` classes `mr-1 h-4 w-4 rotate-180 transition-transform group-hover:-translate-x-2`; text "Abderrazzak Elkhatabi".
   - Note: live uses the right-pointing internal arrow rotated 180°, not the external arrow; identical visually in QA.
 - `h1.text-4xl.font-bold.tracking-tight.text-slate-200.sm:text-5xl` → "All Projects".
 - Table `table#content.mt-12.w-full.border-collapse.text-left`.
