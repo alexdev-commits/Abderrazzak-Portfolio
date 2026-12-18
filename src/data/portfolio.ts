@@ -17,7 +17,7 @@ export const socials = [
   },
   {
     title: "CodePen",
-    url: "https://codepen.io/bchiang7",
+    url: "https://codepen.io/bElkhatabi7",
     icon: "codepen",
   },
   {
@@ -27,7 +27,7 @@ export const socials = [
   },
   {
     title: "Goodreads",
-    url: "https://www.goodreads.com/user/show/143480747-brittany-chiang",
+    url: "https://www.goodreads.com/user/show/143480747-Abderrazzak-Elkhatabi",
     icon: "goodreads",
   },
 ] as const;
@@ -189,13 +189,13 @@ export const projects: Project[] = [
     alt: "Halcyon Theme homepage hero with screenshot of VS Code editor",
     desc: "Minimal dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more.",
     download:
-      "https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode",
+      "https://marketplace.visualstudio.com/items?itemName=AbderrazzakElkhatabi.halcyon-vscode",
   },
   {
-    title: "brittanychiang.com (v4)",
-    link: "https://v4.brittanychiang.com/",
+    title: "AbderrazzakElkhatabi.com (v4)",
+    link: "https://v4.AbderrazzakElkhatabi.com/",
     image: "/images/projects/v4.png",
-    alt: "brittanychiang.com version 4 hero section",
+    alt: "AbderrazzakElkhatabi.com version 4 hero section",
     desc: "An old portfolio site built with Gatsby with 6k+ stars and 3k+ forks",
     tech: ["Gatsby", "Styled Components", "Netlify"],
     github: "https://github.com/alexdev-commits/v4",
@@ -216,7 +216,7 @@ export const writings: Writing[] = [
   {
     title: "Welcome to the AI Parade",
     date: "2026",
-    url: "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+    url: "https://medium.com/@bElkhatabi7/welcome-to-the-ai-parade-765f79b00c30",
     image: {
       src: "/images/writing/ai-parade.png",
       alt: 'Welcome to Black Parade by My Chemical Romance text with "Black" changed to "AI"',
@@ -255,25 +255,25 @@ export const oldSites = [
   {
     title: "v1",
     label: "version 1",
-    url: "https://v1.brittanychiang.com",
+    url: "https://v1.AbderrazzakElkhatabi.com",
     image: "/images/old/v1.png",
   },
   {
     title: "v2",
     label: "version 2",
-    url: "https://v2.brittanychiang.com",
+    url: "https://v2.AbderrazzakElkhatabi.com",
     image: "/images/old/v2.png",
   },
   {
     title: "v3",
     label: "version 3",
-    url: "https://v3.brittanychiang.com",
+    url: "https://v3.AbderrazzakElkhatabi.com",
     image: "/images/old/v3.png",
   },
   {
     title: "v4",
     label: "version 4",
-    url: "https://v4.brittanychiang.com",
+    url: "https://v4.AbderrazzakElkhatabi.com",
     image: "/images/old/v4.png",
   },
 ];

@@ -15,7 +15,7 @@ function ProjectStars({ repoUrl }: { repoUrl: string }) {
 
   useEffect(() => {
     const repo = repoUrl.split("/")[4];
-    fetch(`https://api.github.com/repos/bchiang7/${repo}`)
+    fetch(`https://api.github.com/repos/bElkhatabi7/${repo}`)
       .then((response) => response.json())
       .then((data) => {
         const { stargazers_count } = data;

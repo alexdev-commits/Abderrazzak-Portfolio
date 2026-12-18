@@ -7,5 +7,5 @@ const show = (label, key, before = 200, after = 400) => {
 };
 show("codepen", '"codepen"');
 show("tardis img", "/images/old/v1.png", 350, 300);
-show("tardis screenshot label", "Screenshot of brittanychiang.com", 350, 200);
+show("tardis screenshot label", "Screenshot of AbderrazzakElkhatabi.com", 350, 200);
 show("root", "lg:flex lg:justify-between", 250, 250);

@@ -50,19 +50,19 @@ export function Tardis() {
                 <div className="flex justify-center">
                   <ul
                     className="inline-grid grid-cols-1 gap-2 md:grid-cols-2"
-                    aria-label="Previous iterations of brittanychiang.com"
+                    aria-label="Previous iterations of AbderrazzakElkhatabi.com"
                   >
                     {oldSites.map((site, index) => (
                       <li key={index}>
                         <a
                           className="group relative block transition-all"
                           href={site.url}
-                          aria-label={`brittanychiang.com ${site.label}`}
+                          aria-label={`AbderrazzakElkhatabi.com ${site.label}`}
                         >
                           <Image
                             className="mx-auto rounded border-2 border-zinc-900/30 drop-shadow-md group-hover:drop-shadow-xl"
                             src={site.image}
-                            alt={`Screenshot of brittanychiang.com ${site.label}`}
+                            alt={`Screenshot of AbderrazzakElkhatabi.com ${site.label}`}
                             width={180}
                             height={48}
                           />

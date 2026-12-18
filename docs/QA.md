@@ -1,4 +1,4 @@
-# Live Review — Clone vs brittanychiang.com
+# Live Review — Clone vs AbderrazzakElkhatabi.com
 
 Date: 2026-12-18
 Clone: production build (`npm run build` + `npm run start -- -p 3000`) at `http://localhost:3000`

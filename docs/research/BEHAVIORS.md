@@ -1,4 +1,4 @@
-# Behaviors — brittanychiang.com clone
+# Behaviors — AbderrazzakElkhatabi.com clone
 
 All behaviors below were decoded from the live chunks (`docs/research/live-js/`) and verified against the live site.
 
@@ -60,7 +60,7 @@ callback per entry with isIntersecting:
 
 ## 7. GitHub stars (Projects)
 
-- Client-side fetch on mount for projects with a `github` URL: `https://api.github.com/repos/bchiang7/<repo>` where `<repo>` is path segment 4 of the URL.
+- Client-side fetch on mount for projects with a `github` URL: `https://api.github.com/repos/bElkhatabi7/<repo>` where `<repo>` is path segment 4 of the URL.
 - Renders the star icon + `Number(stargazers_count).toLocaleString("en")` link only after a truthy count arrives; failures are logged and leave the link hidden.
 
 ## 8. Links and navigation

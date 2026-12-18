@@ -37,7 +37,7 @@ export function About() {
   return (
     <div>
       <motion.p className="mb-4" variants={itemVariants}>
-        Hi there! I&apos;m Brittany, and I like building things. I&apos;m a
+        Hi there! I&apos;m Abderrazzak, and I like building things. I&apos;m a
         frontend engineer with expertise in crafting accessible, pixel-perfect
         user interfaces. I take pride in creating thoughtful, inclusive
         products and have a sharp eye for the little details that separate a

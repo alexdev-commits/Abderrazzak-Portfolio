@@ -1,4 +1,4 @@
-# Page Topology — brittanychiang.com
+# Page Topology — AbderrazzakElkhatabi.com
 
 Source of truth: saved SSR HTML, compiled CSS, and JS chunks under `docs/research/`, plus live captures in `docs/design-references/`.
 
@@ -59,7 +59,7 @@ Every section starts with a sticky mobile header (`sticky top-0 z-20 -mx-6 mb-4 
 
 1. **About** — three paragraphs; inline links to Klaviyo and Composer; Korok-seeds hover effect (11 colored letters, 50–300ms stagger, Elma cursor on desktop).
 2. **Experience** — six roles (Klaviyo, Upstatement, Apple, Scout Studio, Starry, MullenLowe U.S.), each with date, role, description, optional related links, and tech tags; list hover dims siblings to 50% and shows the slate backdrop; ends with "View Full Résumé" link to `/resume.pdf` in a new tab.
-3. **Projects** — four projects (Build a Spotify Connected App, Spotify Profile, Halcyon Theme, brittanychiang.com v4) with images, optional GitHub star count (client fetch from `api.github.com/repos/bchiang7/<repo>`), Halcyon install link (`100k+ Installs`), tech tags; ends with "View Full Project Archive" internal link to `/archive`.
+3. **Projects** — four projects (Build a Spotify Connected App, Spotify Profile, Halcyon Theme, AbderrazzakElkhatabi.com v4) with images, optional GitHub star count (client fetch from `api.github.com/repos/bElkhatabi7/<repo>`), Halcyon install link (`100k+ Installs`), tech tags; ends with "View Full Project Archive" internal link to `/archive`.
 4. **Writing** — four posts (2026 AI Parade, 2024 a11y, 2020 Algolia, 2019 Headless CMS) with thumbnails and external links.
 5. **Footer** — "Loosely designed in Figma..." credit line with external links.
 
@@ -84,4 +84,4 @@ Spotlight
 Mounted at the bottom-right of the main page only. Radix Dialog portal renders inside the `absolute bottom-0 right-0` container:
 
 - Overlay: `.DialogOverlay.portal.fixed...` with five empty divs in `.portal-inner` (portal swirl).
-- Content: `.DialogContent.fixed...` with close button, Star-Wars-skewed title, 2×2 grid of previous versions (v1–v4, links to `https://vN.brittanychiang.com`), and CodePen credit link.
+- Content: `.DialogContent.fixed...` with close button, Star-Wars-skewed title, 2×2 grid of previous versions (v1–v4, links to `https://vN.AbderrazzakElkhatabi.com`), and CodePen credit link.

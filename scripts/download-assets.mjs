@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const BASE = "https://brittanychiang.com";
+const BASE = "https://AbderrazzakElkhatabi.com";
 const files = [
   "/favicon/android-chrome-192x192.png",
   "/favicon/android-chrome-512x512.png",

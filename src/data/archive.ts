@@ -522,11 +522,11 @@ export const archiveProjects: ArchiveProject[] = [
     "links": [
       {
         "title": "GitHub",
-        "url": "https://github.com/alexdev-commits/bchiang7.github.io"
+        "url": "https://github.com/alexdev-commits/bElkhatabi7.github.io"
       },
       {
-        "title": "v3.brittanychiang.com",
-        "url": "https://v3.brittanychiang.com/"
+        "title": "v3.AbderrazzakElkhatabi.com",
+        "url": "https://v3.AbderrazzakElkhatabi.com/"
       }
     ]
   },
@@ -578,8 +578,8 @@ export const archiveProjects: ArchiveProject[] = [
         "url": "https://github.com/alexdev-commits/Redesign-myNEU"
       },
       {
-        "title": "bchiang7.github.io/Redesign-myNEU",
-        "url": "https://bchiang7.github.io/Redesign-myNEU/"
+        "title": "bElkhatabi7.github.io/Redesign-myNEU",
+        "url": "https://bElkhatabi7.github.io/Redesign-myNEU/"
       }
     ]
   },
@@ -613,8 +613,8 @@ export const archiveProjects: ArchiveProject[] = [
         "url": "https://github.com/alexdev-commits/v2"
       },
       {
-        "title": "v2.brittanychiang.com",
-        "url": "https://v2.brittanychiang.com/"
+        "title": "v2.AbderrazzakElkhatabi.com",
+        "url": "https://v2.AbderrazzakElkhatabi.com/"
       }
     ]
   },
@@ -662,8 +662,8 @@ export const archiveProjects: ArchiveProject[] = [
         "url": "https://github.com/alexdev-commits/react-profile"
       },
       {
-        "title": "bchiang7.github.io/react-profile",
-        "url": "https://bchiang7.github.io/react-profile/"
+        "title": "bElkhatabi7.github.io/react-profile",
+        "url": "https://bElkhatabi7.github.io/react-profile/"
       }
     ]
   },
@@ -699,8 +699,8 @@ export const archiveProjects: ArchiveProject[] = [
         "url": "https://github.com/alexdev-commits/v1"
       },
       {
-        "title": "v1.brittanychiang.com",
-        "url": "https://v1.brittanychiang.com/"
+        "title": "v1.AbderrazzakElkhatabi.com",
+        "url": "https://v1.AbderrazzakElkhatabi.com/"
       }
     ]
   },
@@ -717,8 +717,8 @@ export const archiveProjects: ArchiveProject[] = [
         "url": "https://github.com/alexdev-commits/fontipsums/"
       },
       {
-        "title": "bchiang7.github.io/fontipsums",
-        "url": "http://bchiang7.github.io/fontipsums/"
+        "title": "bElkhatabi7.github.io/fontipsums",
+        "url": "http://bElkhatabi7.github.io/fontipsums/"
       }
     ]
   },
